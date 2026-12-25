@@ -29,6 +29,11 @@
 * Вторая мозаика была с цветами
 
 * Третья мозаика - рыжий кот
-  
+
+<h3>Ссылки на вышивки, которые были сделаны</h3>
+[Волки](https://cheboksary.topbiser.ru/goods/10404)
+
+
+[Цветок "Лилия"][https://aliexpress.ru/item/1005003386565483.html?utm_referrer=https%3A%2F%2Fyandex.ru%2Fimages%2Fsearch%3Ftext%3D%25D0%25B2%25D1%258B%25D1%2588%25D0%25B8%25D0%25B2%25D0%25BA%25D0%25B0%2B%25D0%25BB%25D0%25B8%25D0%25BB%25D0%25B8%25D0%25B8%2B%25D0%25BA%25D1%2580%25D0%25B5%25D1%2581%25D1%2582%25D0%25B8%25D0%25BA%25D0%25BE%25D0%25BC%26lr%3D14%26search_client%3Dunknown%26p%3D3%26pos%3D34%26ncrnd%3D3159%26rpt%3Dsimage%26numdoc%3D55%26img_url%3Dhttps%253A%252F%252Fae-pic-a1.aliexpress-media.com%252Fkf%252FS2570683499014cf88489f54cab4c1ef5l.jpg](https://ali.click/4dpnv1n)]
 </body>
 </html>
