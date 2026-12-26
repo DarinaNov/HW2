@@ -7,7 +7,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8" />
-<title>Мое увлечение</title>
+ <title>Мое увлечение</title>
 </head>
 <body>
 
